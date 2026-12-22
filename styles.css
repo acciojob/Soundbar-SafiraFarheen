@@ -1,1 +1,31 @@
 /*  your css code here. If applicable */
+body{
+	background-color:#a164df;
+	margin:50px;
+	height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+#buttons{
+	margin:30px;
+	padding:20px;
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	align-items:center;
+	gap:10px;
+	
+}
+.btn, .stop{
+	padding:15px 30px;
+	background-color:rebeccapurple;
+	color:white;
+	border:none;
+	border-radius:5px;	
+	font-size:16px;
+	cursor:pointer;
+}
+.btn:hover, .stop:hover{
+	opacity:0.9
+}
